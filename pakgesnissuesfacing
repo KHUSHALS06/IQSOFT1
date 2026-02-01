@@ -1,0 +1,33 @@
+websockets
+opencv-python
+numpy
+pillow
+aiortc
+av
+pyaudio
+
+
+
+=========Issues facing===============
+
+Ui keeps showing reconnecting attempts 
+
+The ui breaks when there is too many connections
+
+The loop needs to be improved 
+
+Event handling of loops 
+Video error of webrtc 
+
+The server goes not responding sometimes the exe file and the server
+
+The app needs proper cache auto clearing 
+And data if needed 
+
+Increase delay in python for ex ipcamera uses if there is lose of packet it uses the delayed packet present in the buffer stream 
+
+The windows python server should not crash when is running or goes through a error or some service crashes
+
+Or stream crashes 
+
+Also when I hit start stream it should also starting a recording of the live stream until and unless stream is stoped through the button it should save it locally not using Wi-Fi just on start it should start recording and on stop it should stop recording locally not Wi-Fi no Internet
